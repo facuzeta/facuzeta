@@ -2,7 +2,7 @@
 
 Data Engineering Lead at [Flashbots](https://www.flashbots.net). I build and run the data platform behind MEV infrastructure and block building on Ethereum and L2s: blockchain indexing, ETL at petabyte scale, ClickHouse, Airflow and data quality.
 
-Before that I co-founded **Sigmind**, an AI startup on speech and language biomarkers, which merged with TELL (Toolkit to Examine Lifelike Language). I hold a PhD in Computer Science from the University of Buenos Aires and worked as a researcher at CONICET on NLP applied to psychiatry and neuroscience.
+Before that I co-founded **Sigmind**, an AI startup on speech and language biomarkers, which merged with TELL (Toolkit to Examine Lifelike Language). I hold a PhD in Computer Science from the University of Buenos Aires and worked as a researcher at CONICET (Argentina's National Scientific and Technical Research Council) on NLP applied to psychiatry and neuroscience.
 
 **Work with:** ClickHouse · Airflow · Python · SQL · Go · AWS · EVM indexing · MEV · Tendermint/Cosmos
 
